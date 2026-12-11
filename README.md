@@ -97,6 +97,7 @@ AI-driven pronunciation trainers and speech recognition systems that provide det
 - [Pronounce](https://www.pronounce.ai/) - AI speech coach for improving German pronunciation through detailed phonetic analysis.
 - [Pronunciation Coach](https://www.microsoft.com/en-us/education/products/pronunciation-coach) - Microsoft's AI-powered tool integrated in various apps for German pronunciation practice.
 - [Sounds: The Pronunciation App](https://www.macmillandictionary.com/us/sounds/) - Comprehensive phonetics tool with German sound charts and AI-driven practice.
+- [Fish Voice](https://fishvoices.com/) - Browser-based multilingual AI text-to-speech studio supporting natural German narration and pronunciation listening practice alongside 30+ languages.
 - [Flowently](https://www.flowently.ai/) - AI speech therapy and pronunciation improvement tool with German language support.
 - [Accent Hero](https://accenthero.com/) - AI-powered accent reduction tool for German learners wanting to sound more native.
 - [Orai](https://www.orai.com/) - AI speech coach that provides feedback on German speaking delivery, pace, and clarity.
