@@ -86,6 +86,7 @@ AI-powered writing tools that analyze German text, provide grammar corrections, 
 - [TextGears](https://textgears.com/) - Multilingual grammar checker with German support and API for developers.
 - [Scribens](https://www.scribens.com/) - Free grammar checker with German language support and detailed error explanations.
 - [Reverso](https://www.reverso.net/spell-checker/german-spelling-grammar/) - German spell checker and grammar tool with contextual corrections.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Pronunciation and Speech Tools
 
