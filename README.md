@@ -131,6 +131,7 @@ AI-powered reading assistants that help learners understand German texts through
 - [Learning with Texts (LWT)](https://learningwithtexts.com/) - Open-source tool for language learning through reading German texts with AI-assisted vocabulary.
 - [Paralleltext.io](https://paralleltext.io/) - Read German stories with parallel translations and AI-powered comprehension support.
 - [Readly](https://www.readly.com/) - Magazine subscription service with German publications and AI-powered content recommendations.
+- [Beeblio](https://beebl.io/) - Reader for German learners that generates stories, dialogues, and articles from words you already know, with a few new words each time; tap any word for its meaning in context and audio; saved words go into spaced repetition; paste your own text to grade or simplify it to your level. Free with daily limits; paid Plus.
 
 ## AI Tutors and Personalized Learning
 
